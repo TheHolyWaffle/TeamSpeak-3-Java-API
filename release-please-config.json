@@ -9,9 +9,6 @@
       "extra-files": [
         "gradle.properties"
       ],
-      "versioning": "prerelease",
-      "prerelease-type": "beta.1",
-      "prerelease": true,
       "skip-snapshot": true,
       "changelog-path": "CHANGELOG.md",
       "changelog-sections": [
