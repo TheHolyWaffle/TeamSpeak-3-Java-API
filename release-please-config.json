@@ -9,6 +9,7 @@
       "extra-files": [
         "gradle.properties"
       ],
+      "release-as": "2.0.0",
       "skip-snapshot": true,
       "changelog-path": "CHANGELOG.md",
       "changelog-sections": [
