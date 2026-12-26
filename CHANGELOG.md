@@ -5,6 +5,13 @@ modernization release is 2.0.0; its notes also cover tasks #429 and #430, which
 merged before release automation existed. To upgrade from 1.x, follow the
 [2.0 migration guide](MIGRATION.md).
 
+## [2.0.1](https://github.com/TheHolyWaffle/TeamSpeak-3-Java-API/compare/v2.0.0...v2.0.1) (2026-12-26)
+
+
+### Bug Fixes
+
+* **deps:** update dependency com.hierynomus:sshj to v0.50.0 ([#553](https://github.com/TheHolyWaffle/TeamSpeak-3-Java-API/issues/553)) ([a15c067](https://github.com/TheHolyWaffle/TeamSpeak-3-Java-API/commit/a15c067a4dd443be4aea9dffcedd75e8ef677b70))
+
 ## [2.0.0](https://github.com/TheHolyWaffle/TeamSpeak-3-Java-API/compare/v1.3.1...v2.0.0) (2026-12-02)
 
 2.0.0 is a major rewrite of the library with intentional source, binary and behavior breaks: Java 25, SLF4J 2.0, domain APIs, typed IDs, immutable models, `CompletableFuture`, bounded deadlines, queues and reconnects, strict SSH host key verification and an optional Web Query transport. To upgrade from 1.x, follow the [2.0 migration guide](https://github.com/TheHolyWaffle/TeamSpeak-3-Java-API/blob/master/MIGRATION.md); it maps every 1.3.1 method. These notes combine 2.0.0-beta.1, 2.0.0-beta.2 and the changes since.
